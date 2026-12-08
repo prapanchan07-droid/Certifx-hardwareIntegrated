@@ -39,13 +39,13 @@ CertifyX is a hardware-integrated multimodal AI system designed to automate acad
 ## Team Members
 
 | Name | Roll Number | Role |
-|-----------------|-----------------|--------------------------------------------------|
-| [Member 1 Name] | [Roll Number 1] | Team Lead, Backend (FastAPI) & System Integration |
-| [Member 2 Name] | [Roll Number 2] | AI/ML & CNN Tampering Detection |
-| [Member 3 Name] | [Roll Number 3] | Computer Vision (OpenCV), OCR & QR Verification |
-| [Member 4 Name] | [Roll Number 4] | Hardware Design, ESP32-S3 & Lighting Control |
-| [Member 5 Name] | [Roll Number 5] | Frontend Development (React.js) |
-| [Member 6 Name] | [Roll Number 6] | Database (PostgreSQL), Testing & Documentation |
+|---|---|---|
+| Prapanchan V | 7376252AL185 | Team Lead, Backend (FastAPI) & System Integration |
+| Nivedha C | 7376252AL178 | AI/ML & CNN Tampering Detection |
+| Vengatajala M K | 7376252AD367 | Frontend Development (React.js) |
+| Vidusha L S | 7376252IT378 | Computer Vision (OpenCV), OCR & QR Verification |
+| Praveen Kumar S | 7376252AD279 | Hardware Design, ESP32-S3 & Lighting Control |
+| Rithika S | 7376252AD292 | Database (PostgreSQL), Testing & Documentation |
 
 ## How to Run
 
