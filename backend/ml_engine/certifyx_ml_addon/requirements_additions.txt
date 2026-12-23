@@ -1,0 +1,6 @@
+# Add these to backend/requirements.txt when enabling CNN inference.
+# The tabular artifact was trained with scikit-learn 1.3.2, already pinned
+# in backend/requirements.txt; do not override it with a different version.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.4.1
+torchvision==0.19.1
