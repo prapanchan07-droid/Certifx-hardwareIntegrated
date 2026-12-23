@@ -1,0 +1,16 @@
+venv/
+venv311/
+.venv/
+node_modules/
+__pycache__/
+*.log
+.env
+.env.*
+!.env.example
+*.onnx
+Datasets/
+jupyter_runtime/
+*.pt
+*.pth
+*.ckpt
+*.h5

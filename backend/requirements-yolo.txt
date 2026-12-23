@@ -1,0 +1,5 @@
+# Optional: YOLO QR locator. Needs: pip install -r requirements-yolo.txt
+onnxruntime==1.19.2  # last release that supports Python 3.8
+# To MAKE the .onnx file, use scripts/export_qr_yolo_onnx.py in a separate venv
+# (`pip install ultralytics` there; do not install it into this environment, it
+# would add a third OpenCV package). Trained QR weights are not included.

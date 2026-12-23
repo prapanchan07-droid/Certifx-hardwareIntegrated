@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+!.env.example
+*.onnx
+full_page.jpg
+debug_*.png
+debug_*.jpg
+top_right_*.jpg
+top_right_*.png
+huge_*.jpg
